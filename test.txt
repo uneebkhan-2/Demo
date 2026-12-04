@@ -1,1 +1,3 @@
 Hello Students
+Line 2 added
+Today is Friday
